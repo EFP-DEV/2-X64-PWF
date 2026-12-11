@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Le pendu</title>
+  <link rel="stylesheet" href="pendu.css">
+</head>
+<body>
+  <main>
+    <h1>Le pendu</h1>
+    <div class="partie">
+      <figure>
+        <img id="dessin" src="images/pendu-0.svg" alt="Potence vide" width="240" height="240">
+        <figcaption>Erreurs <strong id="compteur-erreurs">0</strong> / 6</figcaption>
+      </figure>
+
+      <section>
+        <h2>Mot à trouver</h2>
+        <p id="mot-masque">______</p>
+        <p>Lettres proposées <strong id="lettres-proposees">Aucune</strong></p>
+
+        <form id="proposition" autocomplete="off">
+          <label for="lettre">Lettre proposée</label>
+          <p id="aide-lettre">Une lettre de A à Z, en majuscule ou en minuscule.</p>
+          <div class="saisie">
+            <input id="lettre" name="lettre" type="text" aria-describedby="aide-lettre" spellcheck="false">
+            <button id="proposer" type="submit">Proposer</button>
+          </div>
+          <p id="message" role="status"></p>
+        </form>
+      </section>
+    </div>
+  </main>
+  <script src="pendu.js"></script>
+</body>
+</html>

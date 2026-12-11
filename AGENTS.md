@@ -192,6 +192,8 @@ separator is introduced.
   repairing, adapting and independently implementing behaviour.
 - Provide models that can be reused in a new situation.
 - Make hints local to the difficulty they address.
+- Begin each hint with a concrete question learners can ask themselves
+  before reading the explanation or example.
 - Use expandable hints and reference material when immediate display would
   reveal too much.
 - Keep complete solutions out of starter files when producing the solution

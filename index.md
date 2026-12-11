@@ -55,11 +55,11 @@ Le module PWF comporte **11 séances** :
 | 4 | 09/10/2026 | [Git, GitHub et pierre, papier, ciseaux](./session_04.md) |
 | 5 | 16/10/2026 | [Git, GitHub et pierre, papier, ciseaux](./session_04.md#4-compléter-pierre-papier-ciseaux) |
 | 6 | 23/10/2026 | [JavaScript boucles ↔ HTML / DOM : construire le document](./session_06.md) |
-|  | 13/11/2026 | [REPORTEE]  |
+|  | 13/11/2026 | Séance reportée (voir séance 10) |
 | 7 | 20/11/2026 | [Chaînes de caractères et chiffrement d’un message](./session_07.md) |
-| 8 | 27/11/2026 | Ergonomie, formulaires et validation |
+| 8 | 27/11/2026 | [Le jeu du pendu — ergonomie, formulaires et validation](./session_08.md) |
 | 9 | 04/12/2026 | Organisation frontend et réalisation intégrée |
-
+| 10 | Selon le groupe (voir ci-dessous) | [Interroger une API avec `fetch()` et afficher une galerie d’images dans le DOM](./session_10.md) |
 | 11 | 11/12/2026 | **Examen** |
 
 **2-CE-X64-B :** 09:30 – 13:00  
@@ -67,10 +67,10 @@ Le module PWF comporte **11 séances** :
 
 ---
 
-Les deux groupes suivent la même progression, sauf pour le report :
+La date de la séance 10 dépend du groupe.
 
-| Groupe | Date de remplacement | Début |
-|---|---|---|
+| Séance | Groupe | Date de remplacement | Début |
+| ---: | --- | --- | --- |
 | 10 | 2-CE-X64-B | Jeudi 26 novembre 2026 | 13 h 30 |
 | 10 | 2-CE-X64-A | Jeudi 10 décembre 2026 | 9 h 30 |
 

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="titre">
+  <title id="titre">Personnage avec une jambe</title>
+  <g fill="none" stroke="#294c41" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 211H202M48 211V26H158" stroke-width="8"/>
+    <path d="M49 66L89 26" stroke-width="6"/>
+    <path d="M158 26V50" stroke-width="4"/>
+  </g>
+  <g fill="none" stroke="#914322" stroke-width="6" stroke-linecap="round">
+    <circle cx="158" cy="68" r="18"/>
+    <path d="M158 86V143"/>
+    <path d="M158 100L129 122"/>
+    <path d="M158 100L187 122"/>
+    <path d="M158 143L135 183"/>
+  </g>
+</svg>
