@@ -47,6 +47,21 @@ fetch(url)
 
 Ce modèle permet de travailler avec des données distantes sans bloquer la page.
 
+Dans la console du navigateur, on interroge l’API pour connaître le nombre d’images reçues et lire l’adresse de la première.
+
+```js
+fetch("https://api.thecatapi.com/v1/images/search?limit=10")
+  .then((response) => response.json())
+  .then((images) => {
+    console.log(images.length);
+    if (images.length > 0) {
+      console.log(images[0].url);
+    }
+  });
+```
+
+Le premier `.then()` reçoit la réponse HTTP. L’expression `response.json()` lit son contenu et renvoie une promesse. Une fois la lecture et la conversion terminées, le deuxième `.then()` reçoit le tableau `images`. C’est à cet endroit que la boucle de la galerie pourra parcourir les résultats.
+
 ---
 
 # 3. La structure des données JSON renvoyées
