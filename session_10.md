@@ -1,9 +1,9 @@
-# Session 09 - API
+# Séance 10 — API
 
 ## Interroger une API et générer une galerie d’images avec le DOM
 
 Ce cours présente les notions nécessaires pour comprendre et réaliser un mini-projet consistant à charger des images depuis une API publique et à les afficher dynamiquement dans une page web.
-Il s’agit de la dernière séance avant l’examen : l’objectif est de consolider les notions essentielles sans introduire de complexité inutile.
+Le projet reprend la boucle `while` et la création d’éléments dans le DOM.
 
 ---
 
@@ -19,9 +19,9 @@ L’API suivante renvoie des images de chats au hasard :
 https://api.thecatapi.com/v1/images/search?limit=10
 ```
 
-Le paramètre `limit=5` signifie : renvoie 5 images.
+Le paramètre `limit=10` demande jusqu’à 10 images.
 
-Lorsque le navigateur interroge cette URL, le serveur renvoie un tableau JSON contenant 5 objets, chacun décrivant une image.
+Lorsque le navigateur interroge cette URL, le serveur renvoie un tableau JSON. Chaque objet du tableau décrit une image.
 
 ---
 
@@ -51,7 +51,7 @@ Ce modèle permet de travailler avec des données distantes sans bloquer la page
 
 # 3. La structure des données JSON renvoyées
 
-La Cat API renvoie un tableau :
+Voici un extrait simplifié de la réponse de la Cat API.
 
 ```json
 [
